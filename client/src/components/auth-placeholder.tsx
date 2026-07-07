@@ -34,9 +34,18 @@ export function AuthPlaceholder({ mode }: { mode: 'login' | 'register' }) {
         </p>
 
         <div className="mt-8 flex flex-col gap-3">
-          <span className="inline-flex min-h-12 items-center justify-center rounded-full bg-saffron-500 px-6 py-3 text-base font-semibold text-white opacity-90">
-            {isRegister ? 'Register (coming soon)' : 'Login (coming soon)'}
-          </span>
+          {isRegister ? (
+            <Link
+              href="/register/employer"
+              className="inline-flex min-h-12 items-center justify-center rounded-full bg-saffron-500 px-6 py-3 text-base font-semibold text-white shadow-lg shadow-saffron-600/25 transition hover:bg-saffron-600"
+            >
+              Register as an organization · <span lang="hi">संस्था रजिस्टर करें</span>
+            </Link>
+          ) : (
+            <span className="inline-flex min-h-12 items-center justify-center rounded-full bg-saffron-500 px-6 py-3 text-base font-semibold text-white opacity-90">
+              Login (coming soon)
+            </span>
+          )}
           <Link
             href={altHref}
             className="text-sm font-semibold text-brand-700 underline-offset-4 hover:underline"

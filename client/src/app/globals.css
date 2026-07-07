@@ -71,8 +71,26 @@ body {
   scroll-margin-top: 5.5rem;
 }
 
+/* Subtle wizard step transition */
+@keyframes step-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-step {
+  animation: step-in 0.35s ease both;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .animate-step {
+    animation: none;
   }
 }
