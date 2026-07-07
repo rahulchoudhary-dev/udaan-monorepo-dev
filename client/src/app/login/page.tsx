@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { AuthPlaceholder } from "@/components/auth-placeholder";
+import OrganizationLogin from "@/components/auth/organization-login";
 import { siteConfig } from "@/constants/site";
 
 export const metadata: Metadata = {
@@ -7,5 +7,5 @@ export const metadata: Metadata = {
 };
 
 export default function LoginPage() {
-  return <AuthPlaceholder mode="login" />;
+  return <OrganizationLogin />;
 }
